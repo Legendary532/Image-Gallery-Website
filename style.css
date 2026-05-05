@@ -247,6 +247,11 @@
         display: grid;
         grid-template-columns: repeat(2, 1fr);
     }
+    #element {
+        width: 100%;
+        font-size: clamp(24px, 5vw, 60px);
+        text-align: center;
+    }
 }
 
 @media (max-width: 480px) {
